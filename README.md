@@ -31,3 +31,8 @@ Each dataset release includes manifest files, supporting notes, and structured d
 ## Next step
 
 Start with the preview pack, then request the matching manifest and licensing terms for the assets you want to evaluate.
+
+## Dataset hubs
+- Hugging Face (evaluation datasets): https://huggingface.co/BWS-Data-Solutions
+- Kaggle (samples & manifests): https://www.kaggle.com/createphotos
+- Commercial licensing — Mirror Suit: https://mozilladatacollective.com/datasets/cmuppz5bm01s5mg067qo2b8x3

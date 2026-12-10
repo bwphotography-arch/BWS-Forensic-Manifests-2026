@@ -1,2 +1,2 @@
-BWS DATA SOLUTIONS - PROPRIETARY DATA LICENSE (c) 2026 Brett Williams Studios LLC. All Rights Reserved.
-This repository and the manifests contained herein are the exclusive property of Brett Williams Studios LLC. Access is provided solely for technical audit and authorized acquisition evaluation. Unauthorized use for AI training or redistribution is strictly prohibited.
+BWS DATA SOLUTIONS - PROPRIETARY DATA LICENSE (c) 2026 Brett Williams, creator and copyright holder. All Rights Reserved.
+This repository and the manifests contained herein are the property of Brett Williams. Brett Williams Studios licenses AI-training rights non-exclusively while retaining copyright; no copyright is assigned, and RAW files are not licensed for resale as stock. Access is provided solely for technical audit and authorized acquisition evaluation. Unauthorized use for AI training or redistribution is strictly prohibited.
